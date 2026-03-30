@@ -1,2 +1,0 @@
-intro h
-exact h
