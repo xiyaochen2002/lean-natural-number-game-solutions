@@ -1,0 +1,2 @@
+-- The shortest proof known to humans would be millions of lines of Lean code.
+-- Your move.
